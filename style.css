@@ -1,0 +1,189 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+*{
+    font-family: "Roboto", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+ul{
+    list-style-type: none;
+    display: flex;
+    gap: 12px;
+}
+
+a{
+    text-decoration: none;
+    color: #F9FAF8;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+}
+
+h1{
+    font-weight: 900;
+    color:#F9FAF8;
+    padding: 10px;
+}
+
+.head,.hero,.hero-2,.quote{
+    margin :auto;
+    max-width: 1200px;
+    
+}
+
+.head{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+
+}
+
+.bg-dark{
+    background-color: #1F2937;
+    
+}
+
+img{
+    width: 700px;
+    height: 350px;
+}
+
+.hero{
+    display: flex;
+    padding: 20px;
+    justify-content: space-between;
+    
+}
+
+h2{
+    font-size: 48px;
+    color: #F9FAF8 ;
+    font-weight: 900;
+}
+
+.main-text {
+    max-width: 400px;
+    
+}
+
+.main-text>p{
+    font-size: 18px;
+    color: #E5E7EB;
+    margin:5px;
+}
+
+.btn , .btn-2{
+    padding:5px 20px ;
+    background: #3882F6;
+    border: none;
+    border-radius: 15px;
+    margin: 8px 0;
+}
+
+.hero-2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:30px;
+    margin-top: 50px ;
+    margin-bottom: 50px ;
+}
+
+.hero-2>p{
+    font-size: 36px;
+    color:#1F2937;
+    font-weight: 900;
+}
+.boxes{
+    display: flex;
+    gap: 30px;
+    justify-content: space-between;
+}
+
+.box{
+    width: 200px;
+    height: 200px;
+    border: #3882F6 2px solid;
+    border-radius: 15px;
+
+}
+
+.info>p{
+    max-width: 200px;
+    text-align: center;
+    font-size: 18px;
+    color: #1F2937;
+    padding: 5px 0;
+}
+
+.bg-gray{
+    background-color: #E5E7EB;
+}
+
+.quote{
+    padding: 150px;
+    max-width: 1100px;
+}
+
+.quote>h3{
+    text-align: left;
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+}
+.quote>p{
+    text-align: right;
+    font-weight: 900;
+    font-size:18px;
+}
+
+.action{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.rectangle {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 100px;
+    width: 1200px;
+    background-color: #3882F6;
+    border-radius: 15px;
+    margin-top:50px;
+    margin-bottom:50px;
+}
+
+.text{
+    font-weight: 900;
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+.text>p{
+    font-size: 16px;
+    font-weight: 300;
+}
+
+.btn-2{
+    border: #E5E7EB 1px solid;
+    color: #E5E7EB;
+}
+
+.footer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.footer>p{
+    padding:50px
+}
